@@ -1,0 +1,14 @@
+digraph Folio {
+ graph [bgcolor="#fcfaf6",pad=.35,nodesep=.35,ranksep=.42]
+ node [shape=box,style="rounded,filled",fillcolor="#dbefe6",color="#82ab99",fontname="DejaVu Sans",fontsize=12,margin="0.21,0.14"]
+ edge [color="#336155",arrowsize=.7]
+ input [label="Streamlit · question + previous topic"]
+ router [label="Gemini agent · tool | search terms"]
+ docs [label="PDF / TXT / MD → overlapping passages"]
+ search [label="TF-IDF cosine search · top 3"]
+ budget [label="Planner only · validate days × minutes"]
+ gen [label="Gemini · answer / quiz / study plan",fillcolor="#fae6bd"]
+ ui [label="Check source IDs → display evidence + update session"]
+ input -> router; router -> search; docs -> search; router -> budget;
+ budget -> gen; search -> gen; gen -> ui
+}

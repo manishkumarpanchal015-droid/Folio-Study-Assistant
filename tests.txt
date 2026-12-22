@@ -1,0 +1,13 @@
+test_agent (test_core.TestFolio.test_agent) ... ok
+test_bad_source (test_core.TestFolio.test_bad_source) ... ok
+test_bad_tool (test_core.TestFolio.test_bad_tool) ... ok
+test_limit (test_core.TestFolio.test_limit) ... ok
+test_local (test_core.TestFolio.test_local) ... ok
+test_memory (test_core.TestFolio.test_memory) ... ok
+test_no_hit (test_core.TestFolio.test_no_hit) ... ok
+test_tool (test_core.TestFolio.test_tool) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.002s
+
+OK

@@ -1,0 +1,5 @@
+Retrieval-augmented generation (RAG) retrieves relevant passages before a language model writes an answer. A citation lets the reader inspect the evidence. Retrieval can miss relevant text, so a fluent answer may still be wrong.
+
+A vector database stores embeddings and associated metadata. Cosine similarity compares vector directions. A larger similarity score indicates closer alignment, not a probability that an answer is correct.
+
+An AI agent selects tools based on a goal. A study planner can retrieve a lesson and calculate a daily time budget. Validating tool arguments and limiting calls can reduce unintended actions.
